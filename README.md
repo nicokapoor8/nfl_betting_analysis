@@ -1,0 +1,1 @@
+This project analyzes over 11,000 NFL games to study the relationship between Vegas betting lines (spreads and totals) and actual game outcomes. I used R to clean and transform the dataset, then I created new categorical variables and developed visualizations to uncover patterns to understand how sportsbooks set expectations.
